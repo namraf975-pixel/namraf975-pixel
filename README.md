@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋 I'm Namra Fatima
 
-<!--
-**namraf975-pixel/namraf975-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌸 AI & ML Student
+📚 Learning Python, FastAPI & Machine Learning
+🚀 Building beginner AI projects
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Machine Learning
+* FastAPI
+* Git & GitHub
+
+## Current Goals
+
+* Build more AI projects
+* Improve coding skills
+* Learn advanced AI systems
+
